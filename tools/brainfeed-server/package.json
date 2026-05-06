@@ -1,9 +1,0 @@
-{
-  "name": "brainfeed-server",
-  "version": "1.0.0",
-  "description": "Local sync server for BrainFeed iPad reader",
-  "main": "server.js",
-  "scripts": {
-    "start": "node server.js"
-  }
-}

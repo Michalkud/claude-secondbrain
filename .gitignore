@@ -42,11 +42,3 @@ Thumbs.db
 
 # Personal media (binary attachments)
 _attachments/
-
-# Generated content
-brainfeed/articles/
-brainfeed/videos/
-brainfeed/podcasts/
-brainfeed/instagram/
-brainfeed/generated/
-brainfeed/assets/

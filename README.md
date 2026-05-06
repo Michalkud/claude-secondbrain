@@ -1,6 +1,6 @@
 # SecondBrain
 
-> A self-maintaining LLM Wiki for [Claude Code](https://docs.claude.com/claude-code) — three layers, thirteen skills, four companion tools.
+> A self-maintaining LLM Wiki for [Claude Code](https://docs.claude.com/claude-code). Three layers, five skills, zero stale notes.
 
 ```mermaid
 flowchart LR
@@ -35,7 +35,7 @@ The pattern is from [Andrej Karpathy's "LLM Wiki" idea](https://x.com/karpathy/s
 
 ## The Skill System
 
-Skills are reusable workflow definitions that Claude reads on demand. Each skill is a markdown file with a trigger, prerequisites, ordered steps, and rules. Invoke them as slash commands (`/ingest`, `/query`, `/lint`) or by natural language.
+Skills are reusable workflow definitions Claude reads on demand. Each skill is a markdown file with a trigger, prerequisites, ordered steps, and rules. Invoke them as slash commands or by natural language.
 
 | Skill | Trigger | What it does |
 |-------|---------|--------------|
@@ -44,14 +44,8 @@ Skills are reusable workflow definitions that Claude reads on demand. Each skill
 | [`lint`](skills/skill-lint.md) | `/lint`, "health check" | Verify index ↔ files match, find orphans, flag stale claims, auto-fix safe issues |
 | [`process-inbox`](skills/skill-process-inbox.md) | `/process-inbox` | Bulk classify + route everything in `inbox/` |
 | [`document-project`](skills/skill-document-project.md) | "document this project" | Crawl a code repo, write 5–6 wiki pages covering arch, algos, decisions, gotchas |
-| [`brainfeed-fetch`](skills/skill-brainfeed-fetch.md) | `/brainfeed-fetch` | Pull RSS + YouTube into `brainfeed/inbox/` |
-| [`brainfeed-score`](skills/skill-brainfeed-score.md) | `/brainfeed-score` | Rate inbox items against your interest profile |
-| [`brainfeed-generate`](skills/skill-brainfeed-generate.md) | `/brainfeed-generate <topic>` | Write a long-form article from vault content |
-| [`brainfeed-podcast`](skills/skill-brainfeed-podcast.md) | `/brainfeed-podcast` | Build a podcast script from top-scored items |
-| [`brainfeed-digest`](skills/skill-brainfeed-digest.md) | `/brainfeed-digest` | Fetch → score → podcast in one command |
-| [`brainfeed-setup`](skills/skill-brainfeed-setup.md) | `/brainfeed-setup` | Bootstrap a feed list and interest profile |
-| [`instagram-batch`](skills/skill-instagram-batch.md) | `/instagram-batch` | Generate a week of post drafts from vault content |
-| [`instagram-post`](skills/skill-instagram-post.md) | `/instagram-post` | Single post draft from a specific source |
+
+Want to extend the framework with domain-specific skills and tools? See [**claude-secondbrain-examples**](https://github.com/<your-username>/claude-secondbrain-examples) for a content-aggregation pipeline (BrainFeed) and an Instagram publisher built on top of this core.
 
 ## How `/ingest` Works
 
@@ -118,7 +112,7 @@ secondbrain/
 ├── manual.md           ← end-user guide
 ├── index.md            ← table of contents for the wiki
 ├── log.md              ← append-only audit trail
-├── skills/             ← 13 workflow definitions Claude reads on demand
+├── skills/             ← 5 workflow definitions Claude reads on demand
 ├── _templates/         ← Obsidian note templates (project, entity, source, …)
 ├── sources/            ← LAYER 1 — immutable raw material
 │   ├── inspections/    ← structured captures (UI exports, etc.)
@@ -132,23 +126,8 @@ secondbrain/
 │   ├── decisions/      ← decisions with rationale
 │   ├── processes/      ← step-by-step procedures
 │   └── self/           ← personal patterns, beliefs (optional)
-├── inbox/              ← drop zone — process via /process-inbox
-└── tools/              ← companion programs (see tools/README.md)
-    ├── brainfeed-fetch/      Node CLI: RSS + YouTube → markdown
-    ├── brainfeed-server/     tiny Express API
-    ├── brainfeed-web/        Next.js dashboard
-    ├── instagram-publisher/  Meta Graph API publisher
-    └── xtts-tts/             XTTS-v2 voice-cloned TTS
+└── inbox/              ← drop zone — process via /process-inbox
 ```
-
-## Companion Tools
-
-The vault works on its own. The tools in `tools/` are **optional power-ups** wired to specific skills:
-
-- **BrainFeed pipeline** (`brainfeed-fetch` + `-server` + `-web` + `xtts-tts`) — turns RSS feeds and YouTube channels into a personalized podcast you actually want to listen to. Skill triad: `/brainfeed-digest` → `/brainfeed-score` → `/brainfeed-podcast`.
-- **Instagram Publisher** — wires the `/instagram-batch` skill to the Meta Graph API for one-command publishing of post drafts authored as markdown.
-
-See [`tools/README.md`](tools/README.md) for install + run instructions.
 
 ## Get Started
 

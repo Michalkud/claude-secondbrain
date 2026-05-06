@@ -46,7 +46,7 @@ steps:          ordered actions
 rules:          invariants to respect
 ```
 
-Skills compose. `/brainfeed-digest` calls fetch → score → podcast. `/process-inbox` calls `/ingest` repeatedly. The skill files in `skills/` are the "stdlib".
+Skills compose. `/process-inbox` calls `/ingest` repeatedly. Domain extensions (see the [examples repo](https://github.com/<your-username>/claude-secondbrain-examples)) chain skills like `fetch → score → podcast`. The skill files in `skills/` are the "stdlib".
 
 Why not bake them into `CLAUDE.md`? Two reasons:
 

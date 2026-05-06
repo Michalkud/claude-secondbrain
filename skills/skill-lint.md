@@ -53,14 +53,6 @@ Identify and fix inconsistencies, orphans, stale claims, and gaps in the wiki. K
 - File names should be `lowercase-kebab-case.md`
 - Tags should be `lowercase-hyphenated`
 
-### 9. BrainFeed Graph Health
-- Topic hubs (`brainfeed/topics/`) with 0 items → suggest removal or note as dormant
-- Concept pages with `brainfeed-sourced` tag but 0 inbound wikilinks → flag as orphans
-- Brainfeed scored notes (`articles/`, `videos/`) with 0 outbound wikilinks → flag as disconnected
-- Topic hubs referencing notes that no longer exist → fix broken links in the items table
-- Concept pages whose source items were all archived (score dropped below threshold) → flag for review
-- Wiki pages with stale `## BrainFeed Discoveries` entries (older than 90 days) → clean up
-
 ## Report Format
 
 Present findings as a checklist:

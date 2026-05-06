@@ -34,7 +34,6 @@ The wiki is a **persistent, compounding artifact**. Cross-references and synthes
 | `inbox/` | Temporary staging area — process quickly | User adds, Claude processes |
 | `journal/` | Daily notes (outside the 3-layer model) | User |
 | `_templates/` | Obsidian note templates | Co-owned |
-| `brainfeed/` | AI content aggregator — articles, videos, podcasts | Claude (via BrainFeed skills) |
 | `_attachments/` | Binary files (images, audio) | Auto-managed |
 
 ## Conventions
@@ -89,13 +88,6 @@ Detailed workflow: `skills/skill-lint.md`
 5. Flag contradictions or stale claims
 6. Report findings, fix what can be auto-fixed
 7. Append lint report to `log.md`
-
-### BrainFeed — Content aggregation
-Detailed workflows: `skills/skill-brainfeed-*.md`
-1. Fetch: Pull new content from RSS feeds and YouTube channels
-2. Score: Rate inbox items against interest profile, generate rich notes
-3. Podcast: Generate audio episodes from top-scored content
-4. Digest: Fetch → score → podcast in one command
 
 ## Rules
 

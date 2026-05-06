@@ -189,7 +189,7 @@ SORT file.name
 - **Tags**: Browse by tag in the tag pane. Tags are lowercase-hyphenated.
 - **Templates**: Press Cmd+T to insert a template when creating new notes manually.
 - **Git**: The vault auto-commits via obsidian-git plugin. Check git log for history.
-- **Local REST API**: The vault runs a local HTTP API (port 27125) for external tools to read/write notes.
+- **Local REST API**: With the [Obsidian Local REST API plugin](https://github.com/coddingtonbear/obsidian-local-rest-api), the vault can expose a local HTTP API (port 27125) for external tools to read/write notes.
 
 ---
 
