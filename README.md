@@ -51,7 +51,7 @@ Skills are reusable workflow definitions Claude reads on demand. Each skill is a
 | [`process-inbox`](skills/skill-process-inbox.md) | `/process-inbox` | Bulk classify + route everything in `inbox/` |
 | [`document-project`](skills/skill-document-project.md) | "document this project" | Crawl a code repo, write 5–6 wiki pages covering arch, algos, decisions, gotchas |
 
-Want to extend the framework with domain-specific skills and tools? See [**claude-secondbrain-examples**](https://github.com/<your-username>/claude-secondbrain-examples) for a content-aggregation pipeline (BrainFeed) and an Instagram publisher built on top of this core.
+Want to extend the framework with domain-specific skills and tools? See [**claude-secondbrain-examples**](https://github.com/Michalkud/claude-secondbrain-examples) for a content-aggregation pipeline (BrainFeed) and an Instagram publisher built on top of this core.
 
 ## How `/ingest` Works
 
@@ -140,7 +140,7 @@ secondbrain/
 ### 1. Clone
 
 ```bash
-git clone https://github.com/<your-username>/claude-secondbrain.git secondbrain
+git clone https://github.com/Michalkud/claude-secondbrain.git secondbrain
 cd secondbrain
 ```
 
