@@ -1,0 +1,52 @@
+# Dependencies
+node_modules/
+*/node_modules/
+
+# Build artifacts
+.next/
+dist/
+build/
+*.tsbuildinfo
+
+# Environment
+.env
+.env.local
+.env.*.local
+*.env
+
+# Logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editor
+.vscode/
+.idea/
+*.swp
+*~
+
+# Obsidian local state
+.obsidian/workspace.json
+.obsidian/workspaces.json
+.obsidian/cache
+.obsidian/global-search.json
+
+# Claude Code local
+.claude/
+.playwright-mcp/
+
+# Personal media (binary attachments)
+_attachments/
+
+# Generated content
+brainfeed/articles/
+brainfeed/videos/
+brainfeed/podcasts/
+brainfeed/instagram/
+brainfeed/generated/
+brainfeed/assets/

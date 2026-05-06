@@ -1,0 +1,10 @@
+services:
+  web:
+    build: .
+    ports:
+      - "3000:3000"
+    volumes:
+      - ${VAULT_PATH:?set VAULT_PATH to your vault root}:/vault:ro
+    environment:
+      - VAULT_PATH=/vault
+    restart: unless-stopped
