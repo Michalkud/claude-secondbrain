@@ -2,6 +2,12 @@
 
 > A self-maintaining LLM Wiki for [Claude Code](https://docs.claude.com/claude-code). Three layers, five skills, zero stale notes.
 
+<p align="center">
+  <img src="docs/images/graph-view.png" alt="Obsidian graph view of a SecondBrain vault — wiki pages as nodes, [[wikilinks]] as edges" width="820">
+  <br>
+  <em>A real SecondBrain knowledge graph: thousands of wiki pages, every link maintained by Claude.</em>
+</p>
+
 ```mermaid
 flowchart LR
   A["sources/<br/>raw, immutable"] -->|"/ingest"| B["wiki/<br/>synthesized, linked"]
@@ -166,11 +172,9 @@ It will read `CLAUDE.md` + `index.md` and walk you through the (fictional) Acme 
 
 ## Gallery
 
-> Screenshots aren't included — capture them yourself once the repo is set up. Step-by-step instructions in [`docs/images/README.md`](docs/images/README.md).
+The hero image above is from a real, mature SecondBrain vault — what your knowledge graph looks like after a few months of `/ingest` runs. Each dot is a wiki page; each line is a `[[wikilink]]` Claude maintains automatically.
 
-- **`docs/images/graph-view.png`** — Obsidian graph view of the (fictional) Acme Robotics cluster
-- **`docs/images/claude-ingest.png`** — `/ingest` running in Claude Code
-- **`docs/images/claude-query.png`** — `/query` running in Claude Code
+To recreate it on your own vault, see [`docs/images/README.md`](docs/images/README.md) for capture steps (graph view + Claude Code `/ingest` and `/query` screenshots).
 
 ## Deeper reading
 

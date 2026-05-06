@@ -30,11 +30,8 @@ Thumbs.db
 *.swp
 *~
 
-# Obsidian local state
-.obsidian/workspace.json
-.obsidian/workspaces.json
-.obsidian/cache
-.obsidian/global-search.json
+# Obsidian local state — ignore the whole dir; users get fresh defaults
+.obsidian/
 
 # Claude Code local
 .claude/
